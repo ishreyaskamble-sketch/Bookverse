@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>BOOKVERSE — Digital Bookstore</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="app-shell">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-icon">B</div>
+      <span>BOOKVERSE</span>
+    </div>
+
+    <div class="nav-label">DISCOVER</div>
+    <nav class="navigation">
+      <a href="#home" class="nav-link active">⌂ &nbsp; Home</a>
+      <a href="#library" class="nav-link">▤ &nbsp; Library</a>
+      <a href="#featured" class="nav-link">✦ &nbsp; Featured</a>
+    </nav>
+
+    <div class="nav-label">YOUR SPACE</div>
+    <nav class="navigation">
+      <a href="#favorites" class="nav-link">♡ &nbsp; Favorites</a>
+      <a href="#about" class="nav-link">◉ &nbsp; About</a>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="profile-avatar">S</div>
+      <div>
+        <strong>Bookverse Reader</strong>
+        <small>Welcome back</small>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MAIN AREA -->
+  <main class="main-content" id="home">
+
+    <header class="topbar">
+      <div>
+        <div class="eyebrow">YOUR DIGITAL READING WORLD</div>
+        <h2>Discover something amazing.</h2>
+      </div>
+
+      <div class="top-actions">
+        <button class="icon-button" id="favoriteView" aria-label="Favorites">♡</button>
+        <button class="profile-button">S</button>
+      </div>
+    </header>
+
+    <!-- SEARCH -->
+    <div class="search-area">
+      <span>⌕</span>
+      <input id="searchInput" type="search"
+        placeholder="Search books, authors and stories...">
+      <span class="search-shortcut">BOOKVERSE</span>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero" id="featured">
+
+      <div class="hero-content">
+        <div class="hero-tag">
+          <span class="live-dot"></span>
+          THE WORLD OF STORIES
+        </div>
+
+        <h1>
+          Stories that take you
+          <span>beyond.</span>
+        </h1>
+
+        <p>
+          Explore extraordinary worlds and discover
+          stories worth remembering.
+        </p>
+
+        <a href="#library" class="primary-button">
+          Explore library <span>↗</span>
+        </a>
+      </div>
+
+      <div class="hero-art">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
+        <div class="hero-book">
+          <div class="book-top">BOOKVERSE ORIGINAL</div>
+          <div class="hero-book-title">
+            THE<br>
+            UNIVERSE<br>
+            OF STORIES
+          </div>
+          <div class="hero-book-star">✦</div>
+          <div class="book-bottom">DISCOVER YOUR NEXT WORLD</div>
+        </div>
+
+        <div class="floating-label">✦ READ SOMETHING NEW</div>
+      </div>
+
+    </section>
+
+    <!-- STATS -->
+    <section class="stats-grid">
+      <div class="stat-card">
+        <span class="stat-icon">▤</span>
+        <div>
+          <strong id="bookCount">1</strong>
+          <small>Books available</small>
+        </div>
+      </div>
+
+      <div class="stat-card">
+        <span class="stat-icon">✦</span>
+        <div>
+          <strong>Explore</strong>
+          <small>New worlds await</small>
+        </div>
+      </div>
+
+      <div class="stat-card">
+        <span class="stat-icon">♡</span>
+        <div>
+          <strong id="favoriteCount">0</strong>
+          <small>Your favorites</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIBRARY -->
+    <section class="library-section" id="library">
+
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">HANDPICKED FOR YOU</div>
+          <h2>Explore the library</h2>
+          <p>Find your next unforgettable read.</p>
+        </div>
+
+        <span class="library-count">YOUR COLLECTION</span>
+      </div>
+
+      <div class="category-row">
+        <button class="category-button active" data-category="All">All books</button>
+        <button class="category-button" data-category="Fiction">Fiction</button>
+        <button class="category-button" data-category="Adventure">Adventure</button>
+        <button class="category-button" data-category="Mystery">Mystery</button>
+      </div>
+
+      <div class="books-grid" id="booksGrid">
+
+        <article class="book-card" data-category="Fiction">
+          <div class="book-cover echo-cover">
+            <div class="cover-label">A BOOKVERSE ORIGINAL</div>
+            <div class="cover-art">✦</div>
+            <h3>ECHOES<br>OF EARTH</h3>
+            <div class="cover-author">A JOURNEY BEYOND HUMANITY</div>
+          </div>
+
+          <div class="book-info">
+            <div>
+              <h3>Echoes of Earth</h3>
+              <p>Original fiction · Bookverse</p>
+            </div>
+            <button class="favorite-button" aria-label="Add to favorites">♡</button>
+          </div>
+
+          <button class="read-button" data-book="Echoes of Earth">
+            Discover book <span>↗</span>
+          </button>
+        </article>
+
+      </div>
+
+      <div class="empty-state" id="emptyState" hidden>
+        <div>⌕</div>
+        <h3>No books found</h3>
+        <p>Try another search or category.</p>
+      </div>
+
+    </section>
+
+    <!-- BOTTOM FEATURE -->
+    <section class="bottom-feature" id="about">
+      <div>
+        <div class="eyebrow">A UNIVERSE OF POSSIBILITIES</div>
+        <h2>Every book opens a new world.</h2>
+        <p>Welcome to Bookverse, where every story has a place.</p>
+      </div>
+      <div class="feature-symbol">✧</div>
+    </section>
+
+    <footer>
+      <div class="footer-brand">✦ BOOKVERSE</div>
+      <p>Made for readers, dreamers and explorers.</p>
+      <small>© 2026 Bookverse. All rights reserved.</small>
+    </footer>
+
+  </main>
+</div>
+
+<!-- BOOK DETAILS MODAL -->
+<div class="modal-overlay" id="bookModal">
+  <div class="modal-box">
+    <button class="modal-close" id="closeModal">×</button>
+    <div class="eyebrow">BOOK DETAILS</div>
+    <h2 id="modalTitle">Echoes of Earth</h2>
+    <p>A story waiting to be discovered.</p>
+    <button class="primary-button" id="modalDone">Close</button>
+  </div>
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
