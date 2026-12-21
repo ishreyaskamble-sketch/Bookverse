@@ -1,17 +1,17 @@
+
 <!DOCTYPE html>
 <html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b1b">
+  <title>BOOKVERSE — Digital Bookstore</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
 
-  <head>
-    <meta charset="UTF-8">
-    <title>BOOKVERSE — Digital Bookstore</title>
-    <link rel="stylesheet" href="./style.css">
+<div class="app-shell">
 
-  </head>
-    
-  <body>
-  <div class="app-shell">
-
-  <!-- SIDEBAR -->
   <aside class="sidebar">
     <div class="brand">
       <div class="brand-icon">B</div>
@@ -40,7 +40,6 @@
     </div>
   </aside>
 
-  <!-- MAIN AREA -->
   <main class="main-content" id="home">
 
     <header class="topbar">
@@ -48,14 +47,12 @@
         <div class="eyebrow">YOUR DIGITAL READING WORLD</div>
         <h2>Discover something amazing.</h2>
       </div>
-
       <div class="top-actions">
-        <button class="icon-button" id="favoriteView" aria-label="Favorites">♡</button>
+        <button class="icon-button" id="favoriteView">♡</button>
         <button class="profile-button">S</button>
       </div>
     </header>
 
-    <!-- SEARCH -->
     <div class="search-area">
       <span>⌕</span>
       <input id="searchInput" type="search"
@@ -63,19 +60,14 @@
       <span class="search-shortcut">BOOKVERSE</span>
     </div>
 
-    <!-- HERO -->
     <section class="hero" id="featured">
-
       <div class="hero-content">
         <div class="hero-tag">
           <span class="live-dot"></span>
           THE WORLD OF STORIES
         </div>
 
-        <h1>
-          Stories that take you
-          <span>beyond.</span>
-        </h1>
+        <h1>Stories that take you <span>beyond.</span></h1>
 
         <p>
           Explore extraordinary worlds and discover
@@ -90,30 +82,24 @@
       <div class="hero-art">
         <div class="orbit orbit-one"></div>
         <div class="orbit orbit-two"></div>
-
         <div class="hero-book">
           <div class="book-top">BOOKVERSE ORIGINAL</div>
           <div class="hero-book-title">
-            THE<br>
-            UNIVERSE<br>
-            OF STORIES
+            THE<br>UNIVERSE<br>OF STORIES
           </div>
           <div class="hero-book-star">✦</div>
           <div class="book-bottom">DISCOVER YOUR NEXT WORLD</div>
         </div>
-
         <div class="floating-label">✦ READ SOMETHING NEW</div>
       </div>
-
     </section>
 
-    <!-- STATS -->
     <section class="stats-grid">
       <div class="stat-card">
         <span class="stat-icon">▤</span>
         <div>
-          <strong id="bookCount">1</strong>
-          <small>Books available</small>
+          <strong id="bookCount">100+</strong>
+          <small>Books in library</small>
         </div>
       </div>
 
@@ -134,17 +120,14 @@
       </div>
     </section>
 
-    <!-- LIBRARY -->
     <section class="library-section" id="library">
-
       <div class="section-heading">
         <div>
-          <div class="eyebrow">HANDPICKED FOR YOU</div>
+          <div class="eyebrow">THE BOOKVERSE COLLECTION</div>
           <h2>Explore the library</h2>
-          <p>Find your next unforgettable read.</p>
+          <p>Discover your next unforgettable read.</p>
         </div>
-
-        <span class="library-count">YOUR COLLECTION</span>
+        <span class="library-count">100+ BOOKS</span>
       </div>
 
       <div class="category-row">
@@ -152,42 +135,22 @@
         <button class="category-button" data-category="Fiction">Fiction</button>
         <button class="category-button" data-category="Adventure">Adventure</button>
         <button class="category-button" data-category="Mystery">Mystery</button>
+        <button class="category-button" data-category="Fantasy">Fantasy</button>
+        <button class="category-button" data-category="Science">Science</button>
+        <button class="category-button" data-category="History">History</button>
+        <button class="category-button" data-category="Education">Education</button>
       </div>
 
-      <div class="books-grid" id="booksGrid">
-
-        <article class="book-card" data-category="Fiction">
-          <div class="book-cover echo-cover">
-            <div class="cover-label">A BOOKVERSE ORIGINAL</div>
-            <div class="cover-art">✦</div>
-            <h3>ECHOES<br>OF EARTH</h3>
-            <div class="cover-author">A JOURNEY BEYOND HUMANITY</div>
-          </div>
-
-          <div class="book-info">
-            <div>
-              <h3>Echoes of Earth</h3>
-              <p>Original fiction · Bookverse</p>
-            </div>
-            <button class="favorite-button" aria-label="Add to favorites">♡</button>
-          </div>
-
-          <button class="read-button" data-book="Echoes of Earth">
-            Discover book <span>↗</span>
-          </button>
-        </article>
-
-      </div>
+      <!-- JavaScript creates the 100+ book cards here -->
+      <div class="books-grid" id="booksGrid"></div>
 
       <div class="empty-state" id="emptyState" hidden>
         <div>⌕</div>
         <h3>No books found</h3>
         <p>Try another search or category.</p>
       </div>
-
     </section>
 
-    <!-- BOTTOM FEATURE -->
     <section class="bottom-feature" id="about">
       <div>
         <div class="eyebrow">A UNIVERSE OF POSSIBILITIES</div>
@@ -206,18 +169,6 @@
   </main>
 </div>
 
-<!-- BOOK DETAILS MODAL -->
-<div class="modal-overlay" id="bookModal">
-  <div class="modal-box">
-    <button class="modal-close" id="closeModal">×</button>
-    <div class="eyebrow">BOOK DETAILS</div>
-    <h2 id="modalTitle">Echoes of Earth</h2>
-    <p>A story waiting to be discovered.</p>
-    <button class="primary-button" id="modalDone">Close</button>
-  </div>
-</div>
-    <script  src="./script.js"></script>
-
-  </body>
-  
+<script src="./script.js"></script>
+</body>
 </html>
