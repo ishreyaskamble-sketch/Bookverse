@@ -1,18 +1,11 @@
-
 document.addEventListener("DOMContentLoaded", () => {
 
-  // ELEMENTS
+  // BOOKVERSE ELEMENTS
   const searchInput = document.getElementById("searchInput");
   const emptyState = document.getElementById("emptyState");
-
-  const categoryButtons =
-    document.querySelectorAll(".category-button");
-
-  const favoriteButtons =
-    document.querySelectorAll(".favorite-button");
-
-  const bookCards =
-    document.querySelectorAll(".book-card");
+  const categoryButtons = document.querySelectorAll(".category-button");
+  const favoriteButtons = document.querySelectorAll(".favorite-button");
+  const bookCards = document.querySelectorAll(".book-card");
 
   const bookCount = document.getElementById("bookCount");
   const favoriteCount = document.getElementById("favoriteCount");
@@ -20,6 +13,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
   let selectedCategory = "All";
   let favoritesOnly = false;
+
+  // YOUR BOOK'S DIRECT PDF ADDRESS
+  const BOOK_PDF_URL =
+    "https://ishreyaskamble-sketch.github.io/Bookverse/echose%20earth.pdf";
 
   // UPDATE COUNTS
   function updateCounts() {
@@ -33,24 +30,19 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // FILTER BOOKS
   function filterBooks() {
-    const searchText =
-      searchInput.value.toLowerCase().trim();
+    const searchText = searchInput.value.toLowerCase().trim();
 
     let visibleBooks = 0;
 
     bookCards.forEach(card => {
-      const title = card.querySelector(
-        ".book-info h3"
-      ).textContent.toLowerCase();
+      const title = card.querySelector(".book-info h3")
+        .textContent.toLowerCase();
 
-      const description = card.querySelector(
-        ".book-info p"
-      ).textContent.toLowerCase();
+      const description = card.querySelector(".book-info p")
+        .textContent.toLowerCase();
 
       const category = card.dataset.category;
-
-      const favoriteButton =
-        card.querySelector(".favorite-button");
+      const favoriteButton = card.querySelector(".favorite-button");
 
       const matchesSearch =
         title.includes(searchText) ||
@@ -121,13 +113,10 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // OPEN ECHOES OF EARTH PDF
+  // OPEN BOOK PDF
   document.querySelectorAll(".read-button").forEach(button => {
     button.addEventListener("click", () => {
-      window.open(
-        "./echose%20earth.pdf",
-        "_blank"
-      );
+      window.open(BOOK_PDF_URL, "_blank");
     });
   });
 
@@ -159,7 +148,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // INITIALIZE
+  // INITIALIZE BOOKVERSE
   updateCounts();
   filterBooks();
 
